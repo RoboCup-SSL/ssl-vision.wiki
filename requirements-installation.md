@@ -19,7 +19,9 @@ The following tools and libraries are required to get and compile SSL-Vision:
    * libdc1394 Version >= 2.0
    * libjpeg
    * libpng
+
 To get all these packages in (Ku,U)buntu, run:
+
     sudo apt-get install subversion g++ libqt4-dev libeigen2-dev \
         protobuf-compiler libprotobuf-dev libdc1394-22 \
         libdc1394-22-dev cmake libjpeg-dev libpng12-dev
@@ -45,11 +47,13 @@ http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view
 
 
 ## Getting and Compiling SSL-Vision
-There are currently no official releases (neither binary nor source) of SSL-Vision but you can check out the most recent version from the [http://code.google.com/p/ssl-vision/source/checkout Subversion repository on Google Code].
+You can check out the most recent version from the [repository](https://github.com/RoboCup-SSL/ssl-vision) using git:
+
+    git clone https://github.com/RoboCup-SSL/ssl-vision.git
 
 After having checked out the code, the code can be built by executing:
+
     make
-The project *should* build without errors or warnings.
 
 ## Starting the Applications
 
