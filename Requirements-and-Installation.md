@@ -27,9 +27,9 @@ To get all these packages in (Ku,U)buntu, run:
 ## Hardware Requirements
 SSL-Vision has been developed and tested on x86-compatible computers. Any more or less up to date machine should run the application smoothly. Since the application is multi-threaded, having multiple CPU cores is an advantage.
 
-The system currently supports 1394B / !FireWire 800 as well as 1394A / !FireWire 400. The support of !Video4Linux and Gigabit Ethernet cameras is intended for the future (see [TODO list of open issues]).
+The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400. The support of Video4Linux and Gigabit Ethernet cameras is intended for the future (see [TODO list of open issues]).
 
-In theory, all !FireWire cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
+In theory, all FireWire cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
 
 
 | Camera               | Resolution | Frame rate | Image encoding |
@@ -40,7 +40,7 @@ In theory, all !FireWire cameras should work with SSL-Vision. Here is a list of 
 
 \* recommended model
 
-We recommend using a PCIx dual-OHCI !FireWire 800 card like the following:
+We recommend using a PCIx dual-OHCI FireWire 800 card like the following:
 http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view/pci-express-dual-ohci-4-ports-1394b.html
 
 
