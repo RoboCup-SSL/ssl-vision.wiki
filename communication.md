@@ -33,8 +33,7 @@ complete detection results of one camera's frame, including robots and balls.
 
 The packet defined in `messages_robocup_ssl_geometry.proto` contains 
 geometry information, namely field dimensions and camera calibration 
-information. This data is currently only sent through the network if the 
-`Publish!` button in the `Publish Geometry` branch is pushed.
+information. This data is published by default at an interval of 3 seconds. The publish interval can be changed by editing the `Interval (seconds)` field under `Publish Geometry -> Auto Publish`.  It can also be manually published by clicking the `Publish!` button in the `Publish Geometry` branch.
 
 # Example client code
 
