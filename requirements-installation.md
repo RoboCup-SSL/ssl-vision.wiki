@@ -12,7 +12,7 @@ The following tools and libraries are required to get and compile SSL-Vision:
    * g++
    * QT >= 4.3 with opengl and networking support
    * cmake
-   * Eigen2
+   * Eigen3
    * Google protocol buffers (protoc)
    * OpenGL
    * GLU
@@ -22,7 +22,7 @@ The following tools and libraries are required to get and compile SSL-Vision:
 
 To get all these packages in (Ku,U)buntu, run:
 
-    sudo apt-get install subversion g++ libqt4-dev libeigen2-dev \
+    sudo apt-get install subversion g++ libqt4-dev libeigen3-dev \
         protobuf-compiler libprotobuf-dev libdc1394-22 \
         libdc1394-22-dev cmake libjpeg-dev libpng12-dev
 
