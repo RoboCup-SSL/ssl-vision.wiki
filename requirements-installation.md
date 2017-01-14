@@ -20,11 +20,7 @@ The following tools and libraries are required to get and compile SSL-Vision:
    * libjpeg
    * libpng
 
-To get all these packages in (Ku,U)buntu, run:
-
-    sudo apt-get install subversion g++ libqt4-dev libeigen3-dev \
-        protobuf-compiler libprotobuf-dev libdc1394-22 \
-        libdc1394-22-dev cmake libjpeg-dev libpng12-dev
+To get all these packages in (Ku,U)buntu, run the `InstallPackagesUbuntu.sh` install script. To get all these packages in Arch, run the `InstallPackagesArch.sh` install script.
 
 ## Hardware Requirements
 SSL-Vision has been developed and tested on x86-compatible computers. Any more or less up to date machine should run the application smoothly. Since the application is multi-threaded, having multiple CPU cores is an advantage.
