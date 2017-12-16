@@ -3,12 +3,12 @@
 
 ## Operating System 
 
-SSL-Vision is a Linux application. We do not plan to support any other operating system in the future. The current reference distribution is Ubuntu / Kubuntu 8.10 (Intrepid Ibex). The application will probably run on any other up to date Linux distribution without problems. For the reference distribution, we made sure that all software dependencies are part of the distribution and have a compatible version, thus no downloads from additional sources will be needed.
+SSL-Vision is a Linux application. We do not plan to support any other operating system in the future. The reference distribution is Ubuntu in the latest LTS version. The application will probably run on any other up to date Linux distribution without problems. For the reference distribution, we made sure that all software dependencies are part of the distribution and have a compatible version, thus no downloads from additional sources will be needed.
 
 
 ## Software Requirements
 The following tools and libraries are required to get and compile SSL-Vision:
-   * subversion
+   * git
    * g++
    * QT >= 4.3 with opengl and networking support
    * cmake
@@ -19,13 +19,15 @@ The following tools and libraries are required to get and compile SSL-Vision:
    * libdc1394 Version >= 2.0
    * libjpeg
    * libpng
+   * (optional) OpenCV
 
-To get all these packages in (Ku,U)buntu, run the `InstallPackagesUbuntu.sh` install script. To get all these packages in Arch, run the `InstallPackagesArch.sh` install script.
+To get all these packages in Ubuntu, run the `InstallPackagesUbuntu.sh` install script. 
+To get all these packages in Arch, run the `InstallPackagesArch.sh` install script.
 
 ## Hardware Requirements
 SSL-Vision has been developed and tested on x86-compatible computers. Any more or less up to date machine should run the application smoothly. Since the application is multi-threaded, having multiple CPU cores is an advantage.
 
-The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400. The support of Video4Linux and Gigabit Ethernet cameras is intended for the future (see [TODO list of open issues]).
+The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400, Video4Linux, Matrix-Vision BlueFox2 (USB) and Gigabit Ethernet cameras (using flycap).
 
 In theory, all FireWire cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
 
