@@ -5,6 +5,9 @@ In 2009, the league committees decided to migrate to a shared vision system (inc
 
 A paper describing SSL-Vision is available [[here|http://www.informatik.uni-bremen.de/agebv/downloads/published/zickler_rs_09.pdf]] (Bibtex file available [[here|http://szickler.net/bibtex.php?id=263]]).
 
+# Example Configuration
+If you are new to ssl-vision and want to get used to it, you can start with a ready to use [config](https://drive.google.com/open?id=1Z3Cg-Lv4Tt-yofx4LY7qTmFxoJ-0QC2m) with images from a real field. Note, that the field has the dimensions of the single sized field, but with four cameras (due to limited room height).
+
 # Standard Marker Colours
 As of RoboCup 2015, teams are required to purchase their own coloured paper for robot markers instead of receiving it at the competition (for teams who are unable to purchase paper ahead of time, the OC can purchase paper for the team and bring it to the competition at the team’s expensive, if advised in advance). The standard marker papers are:
 - [[Pink|http://www.theroyalstore.com/pink-fluorescent-neon-poster-boards-size-14-in-x-22-in-p-11242.html]]
