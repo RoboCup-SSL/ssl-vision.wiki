@@ -48,6 +48,13 @@ For a more effective visualization of data, ssl-vision also contains a
 graphical client. Run it by launching `./bin/graphicalCient` in ssl-vision's 
 main directory.
 
+# Other clients
+
+This is a list of known implementations from the SSL community:
+ - [Node.js](https://github.com/ivanseidel/node-ssl-vision)
+
+If you want to have your own implementation listed here, create a issue.
+
 # Compilation of Google Protocol Buffer Definitions
 Note, that SSL-Vision's make-system will automatically compile the protocol 
 buffer packet definitions into C++ files by invoking `protoc`. The resulting 
