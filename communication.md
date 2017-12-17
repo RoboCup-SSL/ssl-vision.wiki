@@ -1,7 +1,7 @@
 # Communication and Sample Client
 
 All communication from the SSL-Vision system to the clients is performed via UDP 
-Multicast on port 10002 and multicast address 224.5.23.2.
+Multicast on port 10006 (legacy protocol: 10002) and multicast address 224.5.23.2.
 
 Robot and Ball detection results are broadcast immediately when detection 
 completes. Note, that individual cameras run on separate threads, and as such 
@@ -23,6 +23,8 @@ Protocol Buffers](http://code.google.com/p/protobuf/).
 The protobuf packet definitions are defined in the `src/shared/proto/` 
 directory of ssl-vision. Each packet sent through the network is encoded in the 
 wrapper packet, as defined in `messages_robocup_ssl_wrapper.proto`.
+
+See: https://github.com/RoboCup-SSL/ssl-vision/tree/master/src/shared/proto
 
 ## Detection Data
 
