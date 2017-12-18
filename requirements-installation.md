@@ -85,3 +85,5 @@ After a successful compilation process, the `./bin` directory will contain three
    * *vision* - The SSL-Vision application
    * *client* - A simple sample client
    * *graphicalClient* - A graphical sample client
+
+You have to run those executables from the project root folder, e.g. `bin/vision`
