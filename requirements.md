@@ -65,6 +65,14 @@ http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view
 Alternatively a version with housing can be used. Note that the default mount for this camera is a C-Mount (lenses listed above are S-Mount). Please request S-Mount version from Matrix-Vision to use recommended lenses.  
 https://www.matrix-vision.com/USB2.0-industrial-camera-mvbluefox.html
 
+### GigE Camera Recommended Hardware
+In theory, all GigE cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
+
+
+| Camera               | Resolution | Frame rate | Image encoding |
+| :------------------- | :--------- | :--------- | :------------- |
+| Point Grey (FLIR) Grasshopper 3 (GSC-PGE-23S6C)   | 960x600    | 60Hz       | YUV422         |
+
 ## Getting and Compiling SSL-Vision
 You can check out the most recent version from the [repository](https://github.com/RoboCup-SSL/ssl-vision) using git:
 
