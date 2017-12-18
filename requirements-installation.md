@@ -29,6 +29,7 @@ SSL-Vision has been developed and tested on x86-compatible computers. Any more o
 
 The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400, Video4Linux, Matrix-Vision BlueFox2 (USB) and Gigabit Ethernet cameras (using flycap).
 
+### Firewire Camera Recommended Hardware
 In theory, all FireWire cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
 
 
@@ -40,9 +41,29 @@ In theory, all FireWire cameras should work with SSL-Vision. Here is a list of a
 
 \* recommended model
 
+### Matrix-Vision BlueFox Recommended Hardware
+
+Camera: mvBlueFOX-MLC200wC (with S-Mount, M12 thread with 0.5mm pitch)  
+https://www.matrix-vision.com/USB2.0-single-board-camera-mvbluefox-mlc.html
+
+Matching S-Mount Lenses:  
+FoV 62°: https://www.lensation.de/product/BT6020V2/  
+FoV 100°: https://www.lensation.de/product/BT3620C/  
+FoV 140°: https://www.lensation.de/product/BT2520C/
+
+A lock ring is required to fix the lenses to a certain position.  
+Lock Ring: https://www.lensation.de/product/lrm12v2/
+
+With an example setup of one camera at 2.5m height an area of 3.4x2.2m can be covered with a 100° FoV lens. The distortion of the 140° lens is quite large and should be avoided if possible.
+
+Illumination of 1000lux is perfect. It allows shutter times of 5ms. On the above mentioned area this can be achieved with four flourescent tubes (T8, 1200mm, 36W). Cold white color tubes are recommended.
+Less illumination can be tolerated when shutter times are increased.
+
 We recommend using a PCIx dual-OHCI FireWire 800 card like the following:
 http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view/pci-express-dual-ohci-4-ports-1394b.html
 
+Alternatively a version with housing can be used. Note that the default mount for this camera is a C-Mount (lenses listed above are S-Mount). Please request S-Mount version from Matrix-Vision to use recommended lenses.  
+https://www.matrix-vision.com/USB2.0-industrial-camera-mvbluefox.html
 
 ## Getting and Compiling SSL-Vision
 You can check out the most recent version from the [repository](https://github.com/RoboCup-SSL/ssl-vision) using git:
