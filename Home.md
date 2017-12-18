@@ -16,11 +16,11 @@ As of RoboCup 2015, teams are required to purchase their own coloured paper for 
 - [[Yellow|http://www.theroyalstore.com/yellow-poster-boards-size-14-in-x-22-in-p-11168.html]]
 
 # Contents
-[[Requirements and Installation|requirements-installation]]  
+[[Requirements and Installation|requirements]]  
 [[Capturing Images|capturing-images]]  
 [[Field Configuration and Camera Calibration|camera-calibration]]  
 [[Color Segmentation Configuration|color-segmentation-configuration]]  
 [[Team Configuration|team-configuration]]  
 [[Communication and Sample Clients|communication]]  
 [Open Issues](https://github.com/RoboCup-SSL/ssl-vision/issues)  
-[[Development Processes|Development]]
+[[Development Processes|development]]
