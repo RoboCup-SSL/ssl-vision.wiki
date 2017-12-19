@@ -6,4 +6,4 @@ Please cleanup your code, before you submit a PR. During the review of the PR, a
 
 # Who has write permission to the GIT repo?
 
-Write permission is granted to approved members of the SSL community that have sufficient experience in ssl-vision and software development in general. In Github, this is reflected by a team within the RoboCup-SSL organization called 'Core'.
+Write permission is granted to approved members of the SSL community that have sufficient experience in ssl-vision and software development in general. In Github, this is reflected by the [Core team](https://github.com/orgs/RoboCup-SSL/teams/core) within the RoboCup-SSL organization.
