@@ -41,6 +41,9 @@ In theory, all FireWire cameras should work with SSL-Vision. Here is a list of a
 
 \* recommended model
 
+We recommend using a PCIx dual-OHCI FireWire 800 card like the following:
+http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view/pci-express-dual-ohci-4-ports-1394b.html
+
 ### Matrix-Vision BlueFox Recommended Hardware
 
 Camera: mvBlueFOX-MLC200wC (with S-Mount, M12 thread with 0.5mm pitch)  
@@ -58,9 +61,6 @@ With an example setup of one camera at 2.5m height an area of 3.4x2.2m can be co
 
 Illumination of 1000lux is perfect. It allows shutter times of 5ms. On the above mentioned area this can be achieved with four flourescent tubes (T8, 1200mm, 36W). Cold white color tubes are recommended.
 Less illumination can be tolerated when shutter times are increased.
-
-We recommend using a PCIx dual-OHCI FireWire 800 card like the following:
-http://www.alliedvisiontec.com/us/products/accessories/firewire-accessories/view/pci-express-dual-ohci-4-ports-1394b.html
 
 Alternatively a version with housing can be used. Note that the default mount for this camera is a C-Mount (lenses listed above are S-Mount). Please request S-Mount version from Matrix-Vision to use recommended lenses.  
 https://www.matrix-vision.com/USB2.0-industrial-camera-mvbluefox.html
