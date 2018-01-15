@@ -1,10 +1,10 @@
 # Field Configuration and Camera Calibration
 
-## Coordinate System
+## Coordinate System and Camera Assignment
 
-The four cameras and the coordinate system in ssl-vision are set up as shown in the following figure.
+The cameras and the coordinate system in ssl-vision are set up as shown in the following figure. One instance of ssl-vision supports up to four cameras. Cameras are numbered from negative to positive coordinates.
 
-![4 Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/4cam_setup.png)
+![Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/ssl-vision-cameras.png)
 
 ## Field Markings
 
