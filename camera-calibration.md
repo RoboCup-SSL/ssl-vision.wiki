@@ -8,26 +8,24 @@ The cameras and the coordinate system in ssl-vision are set up as shown in the f
 
 ## Field Markings
 
-The field markings are specified as two lists, one of named line segments, and one of named circular arcs. To add / remove markings, change the number under the "Number of Line Segments" or "Number of Arcs" text entry. To reset the field markings to their defaults, click on the "Reset" button.
+The field markings are specified as two lists, one of named line segments, and one of named circular arcs. To add / remove markings, change the number under the "Number of Line Segments" or "Number of Arcs" text entry. To automatically generate those markings from the global field configuration, click the "Update" button.
 
-![Reset Field Markings](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/4cam_field_markings.png)
+![Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/global-field-config.png)
 
 
-The default field markings are as prescribed in the [rules book of RoboCup SSL](http://robocupssl.cpe.ku.ac.th/rules:main)
-
-![Field Markings](https://raw.githubusercontent.com/joydeep-b/ssl-rules/master/img/double-size-field.png)
+The default field markings are as prescribed in the [rules book of RoboCup SSL](http://wiki.robocup.org/Small_Size_League/Rules)
 
 # Camera Calibration
 
-## Reset Field Markings
+## Update Field Markings
 
-First, click on "Reset SSL 20XX" to reset the field markings.
+First, configure the field dimensions in the global field configuration as shown above and press the "Update" button to apply the dimensions to the field markings. You can also adapt the field markings manually by adding/changing line segments or arcs. Those markings are used for line detection.
 
-## Initial Calibration
+## Update Control Points
 
-The initial calibration of the cameras is performed by specifying control points in the image and their corresponding coordinates in the world. The default control points in the 4cam_experimental branch are the corners of each quadrant of the field, but the locations of the control point j for camera i may be changed to any other location from the setting "Camera i / Camera Calibrator / Calibration Parameters / Control point j", as shown in the screenshot below. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
+Choose the correct camera number according to the numbering schema shown above and enter it into the "Global camera id" text field, then press "Update control points". This will update the expected field coordinates of the four control points. You can check and update them under "Camera i / Camera Calibrator / Calibration Parameters / Control point j", if required. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
 
-![Control Points](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/4cam_control_points.png)
+![Control Points](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/camera-calibration.png)
 
 ## Complete Step-by-Step Calibration
 
