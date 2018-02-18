@@ -21,6 +21,31 @@ The default field markings are as prescribed in the [rules book of RoboCup SSL](
 
 First, configure the field dimensions in the global field configuration as shown above and press the "Update" button to apply the dimensions to the field markings. You can also adapt the field markings manually by adding/changing line segments or arcs. Those markings are used for line detection.
 
+Teams can read those markings from the geometry package that is send with the Protobuf Wrapper message. The default markings used for RoboCup 2018 are:
+
+Lines:
+* TopTouchLine
+* BottomTouchLine
+* LeftGoalLine
+* RightGoalLine
+* HalfwayLine
+* CenterLine
+* LeftPenaltyStretch
+* RightPenaltyStretch
+* LeftFieldLeftPenaltyStretch
+* LeftFieldRightPenaltyStretch
+* RightFieldRightPenaltyStretch
+* RightFieldLeftPenaltyStretch
+
+Arcs:
+* CenterCircle
+
+Log files from 2017 and before will additionally contain four more arcs four the legacy penalty area:
+* LeftFieldLeftPenaltyArc
+* LeftFieldRightPenaltyArc
+* RigthFieldLeftPenaltyArc
+* RightFieldRightPenaltyArc
+
 ## Update Control Points
 
 Choose the correct camera number according to the numbering schema shown above and enter it into the "Global camera id" text field, then press "Update control points". This will update the expected field coordinates of the four control points. You can check and update them under "Camera i / Camera Calibrator / Calibration Parameters / Control point j", if required. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
