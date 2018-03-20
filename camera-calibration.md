@@ -12,14 +12,18 @@ The field markings are specified as two lists, one of named line segments, and o
 
 ![Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/global-field-config.png)
 
-
 The default field markings are as prescribed in the [rules book of RoboCup SSL](http://wiki.robocup.org/Small_Size_League/Rules)
+
+In the league, we refer to the different field sizes as follows:
+ - standard field: 4m x 6m (until RoboCup 2014)
+ - double sized field: 6m x 9m (RoboCup 2015 - RoboCup 2017, since RoboCup 2018 for division B)
+ - quad sized field: 9m x 12m (since RoboCup 2018 for division A)
 
 # Camera Calibration
 
 ## Update Field Markings
 
-First, configure the field dimensions in the global field configuration as shown above and press the "Update" button to apply the dimensions to the field markings. You can also adapt the field markings manually by adding/changing line segments or arcs. Those markings are used for line detection.
+First, configure the field dimensions (in mm) in the global field configuration as shown above and press the "Update" button to apply the dimensions to the field markings. You can also adapt the field markings manually by adding/changing line segments or arcs. Those markings are used for line detection.
 
 Teams can read those markings from the geometry package that is send with the Protobuf Wrapper message. The default markings used for RoboCup 2018 are:
 
@@ -48,7 +52,9 @@ Log files from 2017 and before will additionally contain four more arcs four the
 
 ## Update Control Points
 
-Choose the correct camera number according to the numbering schema shown above and enter it into the "Global camera id" text field, then press "Update control points". This will update the expected field coordinates of the four control points. You can check and update them under "Camera i / Camera Calibrator / Calibration Parameters / Control point j", if required. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
+First, choose one of the camera tabs that is backed by a camera. It does not matter, which camera is assigned to which tab and not all tabs have to be used.
+
+Choose the correct camera id according to the numbering schema shown above and enter it into the "Global camera id" text field, then press "Update control points". This will update the expected field coordinates of the four control points. You can check and update them under "Camera i / Camera Calibrator / Calibration Parameters / Control point j", if required. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
 
 ![Control Points](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/camera-calibration.png)
 
