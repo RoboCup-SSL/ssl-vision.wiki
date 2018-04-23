@@ -73,6 +73,29 @@ In theory, all GigE cameras should work with SSL-Vision. Here is a list of all c
 | :------------------- | :--------- | :--------- | :------------- |
 | Point Grey (FLIR) Grasshopper 3 (GSC-PGE-23S6C)   | 960x600    | 60Hz       | YUV422         |
 
+
+## Synchronizing clocks between multiple ssl-vision computers
+If ssl-vision is running on multiple computers (which is required for the quad-sized field in Division A), the time must be synchronized between all instances.
+
+For time synchronization, the recommended way is to setup an NTP server on one instance and configure this server on all other instances. On Ubuntu 16.04, this can be achieved with Chrony:
+
+1. Install chrony: `sudo apt install chrony`
+2. Edit /etc/chrony/chrony.conf:
+
+On the NTP-server:
+```
+# allow serving time even if unsynchronized
+local stratum 10
+# allow connections
+allow 0/0
+```
+On the NTP-clients:
+```
+# set server (set IP to the NTP-server IP)
+server 192.168.0.42
+```
+3. Restart chrony: `sudo systemctl restart chrony`
+
 ## Getting and Compiling SSL-Vision
 You can check out the most recent version from the [repository](https://github.com/RoboCup-SSL/ssl-vision) using git:
 
