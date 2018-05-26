@@ -9,11 +9,14 @@ A paper describing SSL-Vision is available [[here|http://www.informatik.uni-brem
 If you are new to ssl-vision and want to get used to it, you can start with a ready to use [config](https://drive.google.com/open?id=1Z3Cg-Lv4Tt-yofx4LY7qTmFxoJ-0QC2m) with images from a real field. Note, that the field has the dimensions of the single sized field, but with four cameras (due to limited room height).
 
 # Standard Marker Colours
-As of RoboCup 2015, teams are required to purchase their own coloured paper for robot markers instead of receiving it at the competition (for teams who are unable to purchase paper ahead of time, the OC can purchase paper for the team and bring it to the competition at the team’s expensive, if advised in advance). The standard marker papers are:
+As of RoboCup 2015, teams were required to purchase their own colored paper for robot markers instead of receiving it at the competition. For RoboCup 2018, LOC will provide paper at the competition again. OC/TC/LOC will try to find good colors. Some of the standard colors from last years were not ideal.
+
+The standard marker papers until RoboCup 2017 were:
 - [[Pink|http://www.theroyalstore.com/pink-fluorescent-neon-poster-boards-size-14-in-x-22-in-p-11242.html]]
 - [[Green|http://www.theroyalstore.com/green-fluorescent-neon-poster-boards-size-14-in-x-22-in-p-11241.html]]
-- [[Blue|http://www.theroyalstore.com/dark-blue-poster-boards-size-14-in-x-22-in-p-11165.html]]
+- [[Blue|http://www.theroyalstore.com/dark-blue-poster-boards-size-14-in-x-22-in-p-11165.html]] (too dark)
 - [[Yellow|http://www.theroyalstore.com/yellow-poster-boards-size-14-in-x-22-in-p-11168.html]]
+
 
 # Contents
 [[Requirements and Installation|requirements]]  
