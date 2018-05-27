@@ -14,7 +14,7 @@ As of RoboCup 2015, teams were required to purchase their own colored paper for 
 The standard marker papers until RoboCup 2017 were:
 - [[Pink|http://www.theroyalstore.com/pink-fluorescent-neon-poster-boards-size-14-in-x-22-in-p-11242.html]]
 - [[Green|http://www.theroyalstore.com/green-fluorescent-neon-poster-boards-size-14-in-x-22-in-p-11241.html]]
-- [[Blue|http://www.theroyalstore.com/dark-blue-poster-boards-size-14-in-x-22-in-p-11165.html]] (too dark)
+- [[Blue|http://www.theroyalstore.com/light-blue-dark-blue-poster-boards-22-in-28-in-p-11210.html]] (the light side)
 - [[Yellow|http://www.theroyalstore.com/yellow-poster-boards-size-14-in-x-22-in-p-11168.html]]
 
 
