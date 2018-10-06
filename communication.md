@@ -37,21 +37,25 @@ The packet defined in `messages_robocup_ssl_geometry.proto` contains
 geometry information, namely field dimensions and camera calibration 
 information. This data is published by default at an interval of 3 seconds. The publish interval can be changed by editing the `Interval (seconds)` field under `Publish Geometry -> Auto Publish`.  It can also be manually published by clicking the `Publish!` button in the `Publish Geometry` branch.
 
-# Example client code
+# Client applications
+The following sections list some sample clients to quickly get started in different languages
 
+## Console client
 SSL-Vision contains a simple example client in the `src/client` directory. 
 Run it by launching `./bin/client` in ssl-vision's main directory.
 
-# Graphical client
-
+## Graphical client
 For a more effective visualization of data, ssl-vision also contains a 
 graphical client. Run it by launching `./bin/graphicalCient` in ssl-vision's 
 main directory.
 
-# Other clients
-
+## Other clients
 This is a list of known implementations from the SSL community:
- - [Node.js](https://github.com/ivanseidel/node-ssl-vision)
+ - [Node.js](https://github.com/ivanseidel/node-ssl-vision) - console client
+ - [Python](https://github.com/Juniorlimaivd/python-ssl-client) - console client
+ - [Go](https://github.com/RoboCup-SSL/ssl-go-tools) - multiple tools
+ - [C++](https://github.com/RoboCup-SSL/ssl-logtools) - multiple tools
+ - [Go,VueJs](https://github.com/RoboCup-SSL/ssl-vision-client) - graphical web client
 
 If you want to have your own implementation listed here, create a issue.
 
