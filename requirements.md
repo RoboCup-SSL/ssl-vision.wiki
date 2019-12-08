@@ -91,10 +91,27 @@ allow 0/0
 ```
 On the NTP-clients:
 ```
-# set server (set IP to the NTP-server IP)
-server 192.168.0.42
+# set server (IP/host of the NTP-server)
+server ssl-vision-a
 ```
 3. Restart chrony: `sudo systemctl restart chrony`
+
+4. Verify that client is connected with the server: `chronyc sources`
+```
+210 Number of sources = 1
+
+  .-- Source mode  '^' = server, '=' = peer, '#' = local clock.
+ / .- Source state '*' = current synced, '+' = combined , '-' = not combined,
+| /   '?' = unreachable, 'x' = time may be in error, '~' = time too variable.
+||                                                 .- xxxx [ yyyy ] +/- zzzz
+||      Reachability register (octal) -.           |  xxxx = adjusted offset,
+||      Log2(Polling interval) --.      |          |  yyyy = measured offset,
+||                                \     |          |  zzzz = estimated error.
+||                                 |    |           \
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^* ssl-vision-a                  1  10   377   984   -395us[ -734us] +/- 1761us
+```
 
 ## Getting and Compiling SSL-Vision
 You can check out the most recent version from the [repository](https://github.com/RoboCup-SSL/ssl-vision) using git:
