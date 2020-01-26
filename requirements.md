@@ -27,7 +27,9 @@ To get all these packages in Arch, run the `InstallPackagesArch.sh` install scri
 ## Hardware Requirements
 SSL-Vision has been developed and tested on x86-compatible computers. Any more or less up to date machine should run the application smoothly. Since the application is multi-threaded, having multiple CPU cores is an advantage.
 
-The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400, Video4Linux, Matrix-Vision BlueFox2 (USB) and Gigabit Ethernet cameras (using flycap).
+The system currently supports 1394B / FireWire 800 as well as 1394A / FireWire 400, Video4Linux, Matrix-Vision BlueFox2 (USB), Gigabit Ethernet (using flycap) and FLIR USB3 (using Spinnaker SDK) cameras.
+
+Till 2018, AVT Stingray F046C firewire cameras have been used at official RoboCup tournaments. Since 2019, new USB 3 FLIR Blackfly S (BFS-U3-51S5C-C) cameras are used.
 
 ### Firewire Camera Recommended Hardware
 In theory, all FireWire cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
@@ -65,6 +67,7 @@ Less illumination can be tolerated when shutter times are increased.
 Alternatively a version with housing can be used. Note that the default mount for this camera is a C-Mount (lenses listed above are S-Mount). Please request S-Mount version from Matrix-Vision to use recommended lenses.  
 https://www.matrix-vision.com/USB2.0-industrial-camera-mvbluefox.html
 
+
 ### GigE Camera Recommended Hardware
 In theory, all GigE cameras should work with SSL-Vision. Here is a list of all cameras we actually use for testing and thus _know_ how they perform:
 
@@ -72,6 +75,13 @@ In theory, all GigE cameras should work with SSL-Vision. Here is a list of all c
 | Camera               | Resolution | Frame rate | Image encoding |
 | :------------------- | :--------- | :--------- | :------------- |
 | Point Grey (FLIR) Grasshopper 3 (GSC-PGE-23S6C)   | 960x600    | 60Hz       | YUV422         |
+
+
+### FLIR USB3 Recommended Hardware
+
+Camera: FLIR Blackfly S (BFS-U3-51S5C-C)
+
+Lense: Kowa KOW-LM5JCM
 
 
 ## Synchronizing clocks between multiple ssl-vision computers
