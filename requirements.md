@@ -132,6 +132,8 @@ After having checked out the code, the code can be built by executing:
 
     make
 
+NOTE: Please refer to [README.md#Supported-Cameras](https://github.com/RoboCup-SSL/ssl-vision/blob/master/README.md#supported-cameras) to use USB cameras.
+
 ## Starting the Applications
 
 Depending on the configuration of your OS, you might need to ensure that you have full access to the FireWire devices `/dev/fw*`. This _might_ require logging in as root.
