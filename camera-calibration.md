@@ -4,13 +4,13 @@
 
 The cameras and the coordinate system in ssl-vision are set up as shown in the following figure. One instance of ssl-vision supports up to four cameras. Cameras are numbered from negative to positive coordinates.
 
-![Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/ssl-vision-cameras.png)
+![Camera Setup](images/ssl-vision-cameras.png)
 
 ## Field Markings
 
 The field markings are specified as two lists, one of named line segments, and one of named circular arcs. To add / remove markings, change the number under the "Number of Line Segments" or "Number of Arcs" text entry. To automatically generate those markings from the global field configuration, click the "Update" button.
 
-![Camera Setup](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/global-field-config.png)
+![Camera Setup](images/global-field-config.png)
 
 The default field markings are as prescribed in the [rules book of RoboCup SSL](http://wiki.robocup.org/Small_Size_League/Rules)
 
@@ -56,23 +56,28 @@ First, choose one of the camera tabs that is backed by a camera. It does not mat
 
 Choose the correct camera id according to the numbering schema shown above and enter it into the "Global camera id" text field, then press "Update control points". This will update the expected field coordinates of the four control points. You can check and update them under "Camera i / Camera Calibrator / Calibration Parameters / Control point j", if required. To move the control points around in the image, make sure that the "Calibration" option under visualizations is checked, and that the camera calibration tab on the right is active.
 
-![Control Points](https://github.com/RoboCup-SSL/ssl-vision/wiki/images/camera-calibration.png)
+![Control Points](images/camera-calibration.png)
 
 ## Complete Step-by-Step Calibration
 
 1. Enable the camera visualization and check the "camera calibration" and "calibration result" options.
 2. Select the camera calibration tab on the right, and click on "Reset".
-![Step 1](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/calibration_step1.png)
+
+![Step 1](images/calibration_step1.png)
 3. Drag the control points to the locations in the image that correspond to the specified world locations. In the screenshot below, the control points include the center of the field and the intersection of the defense arc and the goal line.
 4. Click on "Do Initial Calibration".
-![Step 4](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/calibration_step2.png)
-5. Drag the camera height and camera distortion markers till the calibration result roughly approximates the actual field lines. Click on "Do Initial Calibration" again to update the initial calibration guess. Repeat to refine if required.
-![Step 5](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/calibration_step3.png)
-6. Under the visualizations, turn on "Detected edges" and drag the "Line Search Corridor Width" slider on the calibration tab to increase the search corridors till they include the field markings. Click on "Detect additional points".
-![Step 6](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/calibration_step4.png)
-7. The detected edges will be displayed. Now click on "Do full calibration" to calibrate using all detected points.
-8. If necessary, repeat the last 2 steps with a smaller corridor width to refine the calibration result. The final result should match will with the image, as shown below.
-![Step 8](https://github.com/RoboCup-SSL/ssl-vision/blob/wiki/images/calibration_step5.png)
+
+![Step 4](images/calibration_step2.png)
+6. Drag the camera height and camera distortion markers till the calibration result roughly approximates the actual field lines. Click on "Do Initial Calibration" again to update the initial calibration guess. Repeat to refine if required.
+
+![Step 5](images/calibration_step3.png)
+8. Under the visualizations, turn on "Detected edges" and drag the "Line Search Corridor Width" slider on the calibration tab to increase the search corridors till they include the field markings. Click on "Detect additional points".
+
+![Step 6](images/calibration_step4.png)
+10. The detected edges will be displayed. Now click on "Do full calibration" to calibrate using all detected points.
+11. If necessary, repeat the last 2 steps with a smaller corridor width to refine the calibration result. The final result should match will with the image, as shown below.
+
+![Step 8](images/calibration_step5.png)
 
 ## Calibration with OpenCV model
 .NOTE: Not yet on master, see #163
