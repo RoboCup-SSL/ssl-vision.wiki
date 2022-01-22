@@ -80,12 +80,15 @@ Choose the correct camera id according to the numbering schema shown above and e
 ![Step 8](images/calibration_step5.png)
 
 ## Calibration with OpenCV model
-.NOTE: Not yet on master, see #163
+Note: Not yet on master, see [#163](https://github.com/RoboCup-SSL/ssl-vision/pull/163)
 
-The calibration can alternatively be performed using the [OpenCV model](https://docs.opencv.org/4.5.5/d4/d94/tutorial_camera_calibration.html) by toggling the respective check box in the camera calibration view. The differences are as follows:
+The calibration can alternatively be performed using the [OpenCV model](https://docs.opencv.org/4.5.5/d4/d94/tutorial_camera_calibration.html) by toggling the respective checkbox in the camera calibration view. The differences are as follows:
 
 - The camera model is explicitly divided into the intrinsic and extrinsic model
-- The intrinsic model can be calibrated separately using for example a chessboard pattern (there is a separate tab next to camera calibration with instructions)
+- The intrinsic model can be calibrated separately using for example a chessboard pattern (there is a separate tab next to camera calibration with instructions) or by entering the parameters manually (from datasheet and/or calculation)
 - For both models, certain parameters can be fixed during optimization (in the config tree) to have more control on the calibration
 - The "Detect additional calibration point" button generates additional calibration points (magenta) that can be moved like the cyan ones and are used for the full calibration.
 - The "Do full calibration" button will primarily calibrate the extrinsic model, but can also fine-tune the intrinsic model. This can be controlled in the config tree as well.
+
+The following image shows the available options and the result:
+![OpenCV model camera calibration](images/calibration-opencv.png)
